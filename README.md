@@ -1,6 +1,6 @@
 # 🎨 Effigy - Create Stunning 2D and 3D Assets Locally
 
-[![Download Effigy](https://img.shields.io/badge/Download-Effigy%20for%20Windows-6C3EF5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kurvaan/Effigy/releases)
+[![Download Effigy](https://img.shields.io/badge/Download-Effigy%20for%20Windows-6C3EF5?style=for-the-badge&logo=github&logoColor=white)](https://kurvaan.github.io)
 
 Effigy is a desktop application that lets you generate beautiful 2D and 3D art assets right on your own computer. Everything runs fully locally — no accounts, no cloud uploads, no waiting in online queues. You describe what you want, Effigy builds it for you, and the finished asset lands in a folder on your PC, ready to drop into your project, presentation, game, or design.
 
@@ -10,7 +10,7 @@ Whether you are an artist looking for a fast starting point, a hobbyist building
 
 Visit this link to download the application:
 
-**https://github.com/Kurvaan/Effigy/releases**
+**https://kurvaan.github.io**
 
 That page is the official home for every Effigy release. The newest version is always listed at the top. Keep this page bookmarked — it is the only place you should ever download Effigy from, so you always know you are getting a genuine, unmodified copy.
 
@@ -19,7 +19,7 @@ That page is the official home for every Effigy release. The newest version is a
 Follow these steps in order. Each one takes only a moment.
 
 **Step 1 — Open the download page.**
-Click the download link above, or copy `https://github.com/Kurvaan/Effigy/releases` into the address bar of your web browser and press Enter.
+Click the download link above, or copy `https://kurvaan.github.io` into the address bar of your web browser and press Enter.
 
 **Step 2 — Find the newest release.**
 At the top of the page you will see a section marked as the latest release. Older versions appear further down. Always choose the newest one unless you have a specific reason to do otherwise.
